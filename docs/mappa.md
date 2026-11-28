@@ -1,29 +1,29 @@
 # Mappa del codice
-<!-- generata da scripts/azienda/mappa-sonnet.py (prima passata, Sonnet); la manutenzione la fa genera-mappa.sh (Ollama): riempie solo le righe vuote -->
+<!-- generata da scripts/azienda/genera-mappa.sh; righe vuote = da completare, rilancia lo script -->
 
-- `.claude/settings.json` — Claude Code project permissions: allows gh and git push origin commands, denies rm, force pushes and hard resets.
+- `.claude/settings.json` — file dati
 - `CLAUDE.md` — Project instructions for agents: read docs, work only on branches and PRs, never delete, main checkout is read-only.
 - `CNAME` — Custom domain www.traslochimalusardi.it used by GitHub Pages to serve the site.
 - `LICENSE.txt` — Creative Commons Attribution 3.0 license text covering the HTML5 UP Alpha template.
 - `README.md` — Project overview: static showcase site structure, how to run it, publishing via GitHub Pages and cache-busting release steps.
 - `README.txt` — Original HTML5 UP Alpha template readme with author notes and credits.
-- `assets/css/fontawesome-all.min.css` — Minified Font Awesome icon font stylesheet used for icons across the pages.
-- `assets/css/main.css` — Compiled main stylesheet of the Alpha template defining the site layout and look.
-- `assets/js/breakpoints.min.js` — Minified breakpoints library that detects responsive media query changes for the template scripts.
-- `assets/js/browser.min.js` — Minified browser and OS detection helper used by the template.
-- `assets/js/jquery.dropotron.min.js` — Minified jQuery plugin providing dropdown menus for the site navigation.
-- `assets/js/jquery.min.js` — Minified jQuery library required by the template scripts and plugins.
-- `assets/js/jquery.scrollex.min.js` — Minified jQuery plugin triggering effects when elements scroll into view.
-- `assets/js/main.js` — Template main script: breakpoints, load animations, dropdown menu, mobile nav panel and banner scroll behavior.
-- `assets/js/util.js` — jQuery utilities for the template: navList link builder, panel slide-out menus and form placeholder helpers.
-- `assets/sass/libs/_breakpoints.scss` — Sass mixins for defining and applying responsive media query breakpoints.
-- `assets/sass/libs/_functions.scss` — Sass helper functions such as list manipulation and variable lookup used by the template.
-- `assets/sass/libs/_html-grid.scss` — Sass mixin generating the 12-column responsive HTML grid classes.
-- `assets/sass/libs/_mixins.scss` — Sass mixins for icons, padding, and other reusable style snippets of the template.
-- `assets/sass/libs/_vars.scss` — Sass variables for sizes, durations, fonts and misc settings of the template.
-- `assets/sass/libs/_vendor.scss` — Sass mixin adding vendor prefixes to CSS properties.
-- `assets/sass/main.scss` — Sass source of the main stylesheet, importing libs and defining all template styles.
-- `assets/webfonts/fa-regular-400.svg` — Font Awesome regular SVG webfont file for legacy browser icon rendering.
+- `assets/css/fontawesome-all.min.css` — file dati
+- `assets/css/main.css` — file dati
+- `assets/js/breakpoints.min.js` — file dati
+- `assets/js/browser.min.js` — file dati
+- `assets/js/jquery.dropotron.min.js` — file dati
+- `assets/js/jquery.min.js` — file dati
+- `assets/js/jquery.scrollex.min.js` — file dati
+- `assets/js/main.js` — file dati
+- `assets/js/util.js` — file dati
+- `assets/sass/libs/_breakpoints.scss` — file dati
+- `assets/sass/libs/_functions.scss` — file dati
+- `assets/sass/libs/_html-grid.scss` — file dati
+- `assets/sass/libs/_mixins.scss` — file dati
+- `assets/sass/libs/_vars.scss` — file dati
+- `assets/sass/libs/_vendor.scss` — file dati
+- `assets/sass/main.scss` — file dati
+- `assets/webfonts/fa-regular-400.svg` — file dati
 - `chi-siamo.html` — About page presenting the company history, experience and reasons to choose it, with SEO metadata and JSON-LD.
 - `contatti.html` — Contact page with quote request details and company contacts, with SEO metadata and JSON-LD.
 - `docs/1_vision.md` — Project vision: goals, principles and out-of-scope items of the static showcase site.
